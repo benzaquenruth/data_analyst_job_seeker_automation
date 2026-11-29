@@ -3,7 +3,8 @@ Here we also collect the data, but also do the ratings and the cover letters. Ev
 
 tools: 8n8
 
-<img width="1152" height="451" alt="Screenshot 2026-03-17 115316" src="https://github.com/user-attachments/assets/d24b1e60-6c7f-4f06-9c60-a5cda1275bc6" />
+<img width="1248" height="484" alt="n8n" src="https://github.com/user-attachments/assets/cb1f824b-6434-40b5-a932-864fb0ffce09" />
+
 
 ## Workflow
 
